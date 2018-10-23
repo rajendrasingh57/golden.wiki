@@ -1,1 +1,1 @@
-Welcome to the golden wiki!
+Welcome to the wiki.
